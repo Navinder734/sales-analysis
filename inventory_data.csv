@@ -1,0 +1,9 @@
+product_id,product_name,category,current_stock,reorder_level,supplier,lead_time_days
+ELEC001,iPhone 14,Electronics,164,50,Supplier C,14
+ELEC002,Samsung TV,Electronics,581,50,Supplier B,7
+CLOTH001,Nike Shoes,Clothing,565,50,Supplier C,7
+CLOTH002,Levi Jeans,Clothing,719,50,Supplier B,7
+HOME001,Coffee Maker,Home,654,50,Supplier A,7
+HOME002,Blender,Home,792,50,Supplier B,14
+BOOK001,Python Cookbook,Books,802,50,Supplier B,7
+SPORT001,Yoga Mat,Sports,477,50,Supplier A,7
